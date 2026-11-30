@@ -1,5 +1,5 @@
 {% set name = "fts3" %}
-{% set version = "3.14.4" %}
+{% set version = "3.14.5" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/fts3-{{ version }}.tar.gz
-  sha256: 6c3ca12d8dfb077b78e9788af9b01d99fca1a125d5a3263263ce0e6bf89b075f
+  sha256: c0f137bff9625f45744a56e45abda49947b5481d96c5d86c8e9883a9ba3a8ef2
 
 build:
   number: 0
